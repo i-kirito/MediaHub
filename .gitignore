@@ -1,0 +1,29 @@
+# runtime data
+data/*
+!data/.gitkeep
+config/*
+!config/.gitkeep
+
+# databases and journals
+*.db
+*.db-*
+*.sqlite3
+*.sqlite3-*
+*-wal
+*-shm
+
+# secrets
+.env
+.env.*
+config/config.json
+*.pem
+*.key
+
+# logs and caches
+*.log
+__pycache__/
+
+# build artifacts
+overlay/ffprobe
+backups/
+*.bak

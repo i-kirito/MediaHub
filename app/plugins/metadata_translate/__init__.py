@@ -1,0 +1,1 @@
+"""EmbyPulse metadata translation plugin."""
